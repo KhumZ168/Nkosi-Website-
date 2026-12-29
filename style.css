@@ -1,0 +1,590 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 30px 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Georgia, serif;
+
+    color: #75613B;
+
+    background: linear-gradient(
+        135deg,
+        #FFF9F5,
+        #FFFFFF,
+        #FCE4EC
+    );
+
+    overflow-x: hidden;
+    position: relative;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+    width: 100%;
+    max-width: 500px;
+
+    margin: auto;
+    padding: 30px 25px;
+
+    background: #FFFFFF;
+
+    border: 2px solid #F8D7E3;
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 10px 35px rgba(220, 130, 160, 0.15);
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =========================
+   SCREEN CONTROL
+========================= */
+
+.screen {
+    width: 100%;
+    padding: 20px 5px;
+
+    animation: fadeIn 0.7s ease;
+}
+
+.hidden {
+    display: none !important;
+}
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================
+   HEADINGS AND TEXT
+========================= */
+
+h1 {
+    color: #D66A91;
+
+    font-size: 30px;
+
+    margin: 20px 0;
+
+    line-height: 1.3;
+}
+
+h2 {
+    color: #C87996;
+}
+
+.small-heading {
+    color: #D98AA5;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    font-weight: bold;
+
+    line-height: 1.8;
+}
+
+.intro {
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    max-width: 330px;
+
+    margin: 20px auto;
+}
+
+.footer-text {
+    color: #C99AAA;
+
+    font-size: 12px;
+
+    margin-top: 25px;
+}
+
+
+/* =========================
+   WELCOME PAGE
+========================= */
+
+.flower-decoration {
+    font-size: 45px;
+
+    margin-bottom: 15px;
+}
+
+.welcome-heart {
+    color: #E99BB5;
+
+    font-size: 70px;
+
+    margin: 20px;
+
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+    background: #E99BB5;
+
+    color: white;
+
+    border: none;
+
+    padding: 14px 25px;
+
+    border-radius: 30px;
+
+    font-family: Georgia, serif;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    margin-top: 15px;
+
+    box-shadow:
+        0 5px 12px rgba(220, 130, 160, 0.2);
+
+    transition: 0.3s ease;
+
+}
+
+button:hover {
+    background: #D9789B;
+
+    transform: translateY(-3px);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+button.secondary {
+    background: #FFF0F5;
+
+    color: #C87996;
+
+    border: 1px solid #F4C7D7;
+
+    box-shadow: none;
+}
+
+
+/* =========================
+   LETTER PAGE
+========================= */
+
+.letter-decoration {
+    color: #E99BB5;
+
+    font-size: 35px;
+
+    margin-bottom: 10px;
+}
+
+.letter-card {
+    background: #FFFAFC;
+
+    border: 1px solid #F5D4E0;
+
+    border-radius: 18px;
+
+    padding: 25px 20px;
+
+    margin: 20px auto;
+
+    text-align: left;
+
+    box-shadow:
+        0 8px 25px rgba(220, 130, 160, 0.08);
+}
+
+.letter-top {
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #E99BB5;
+
+    font-size: 22px;
+
+    margin-bottom: 25px;
+}
+
+.letter-card h2 {
+    color: #D66A91;
+
+    font-size: 23px;
+}
+
+.letter-content p {
+    color: #75613B;
+
+    font-size: 15px;
+
+    line-height: 2;
+
+    margin: 18px 0;
+}
+
+.letter-signature {
+    color: #C87996;
+
+    margin-top: 30px;
+
+    line-height: 1.8;
+}
+
+.letter-signature h3 {
+    color: #D66A91;
+
+    font-family: cursive;
+
+    font-size: 22px;
+}
+
+.letter-footer {
+    font-style: italic;
+
+    color: #C87996;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================
+   PROPOSAL PAGE
+========================= */
+
+.proposal-flower {
+    font-size: 42px;
+
+    margin: 15px;
+}
+
+.photo-frame {
+    background: #FFF0F5;
+
+    border: 7px solid #F8D7E3;
+
+    border-radius: 18px;
+
+    padding: 5px;
+
+    width: 100%;
+
+    max-width: 280px;
+
+    margin: 20px auto;
+
+    overflow: hidden;
+}
+
+.photo-frame img {
+    display: block;
+
+    width: 100%;
+
+    height: 230px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+}
+
+.proposal-intro {
+    max-width: 330px;
+
+    margin: 20px auto;
+
+    line-height: 1.7;
+}
+
+.main-question {
+    color: #D66A91;
+
+    font-size: 25px;
+
+    margin: 25px 0 15px;
+
+    line-height: 1.4;
+}
+
+.proposal-subtitle {
+    color: #C87996;
+
+    font-size: 14px;
+
+    font-style: italic;
+}
+
+.proposal-buttons {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 5px;
+
+    margin-top: 25px;
+}
+
+.proposal-buttons button {
+    width: 100%;
+
+    max-width: 260px;
+}
+
+.response-message {
+    color: #C87996;
+
+    font-style: italic;
+
+    font-size: 14px;
+
+    margin-top: 15px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   FINAL PAGE
+========================= */
+
+.success-flower {
+    font-size: 65px;
+
+    margin: 20px 0;
+}
+
+.final-message {
+    line-height: 1.8;
+
+    max-width: 330px;
+
+    margin: 20px auto;
+}
+
+.final-decoration {
+    color: #E99BB5;
+
+    font-size: 35px;
+
+    margin-top: 30px;
+
+    letter-spacing: 10px;
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.floating-heart {
+    position: fixed;
+
+    bottom: -40px;
+
+    left: 0;
+
+    display: block;
+
+    color: #E99BB5;
+
+    pointer-events: none;
+
+    z-index: 0;
+
+    line-height: 1;
+
+    white-space: nowrap;
+
+    animation: rise 7s linear forwards;
+}
+
+@keyframes rise {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 0.7;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================
+   HEART BURST
+========================= */
+
+.burst-heart {
+    position: fixed;
+
+    pointer-events: none;
+
+    z-index: 3;
+
+    animation: burst 1.2s ease-out forwards;
+}
+
+@keyframes burst {
+
+    0% {
+        transform:
+            translate(-50%, -50%)
+            scale(0.5);
+
+        opacity: 1;
+    }
+
+    100% {
+        transform:
+            translate(
+                calc(-50% + var(--x)),
+                calc(-50% + var(--y))
+            )
+            scale(1.5);
+
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    .container {
+        padding: 22px 17px;
+
+        border-radius: 22px;
+    }
+
+    .screen {
+        padding: 15px 3px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .intro {
+        font-size: 15px;
+    }
+
+    .letter-card {
+        padding: 20px 16px;
+    }
+
+    .letter-card h2 {
+        font-size: 21px;
+    }
+
+    .letter-content p {
+        font-size: 14px;
+    }
+
+    .main-question {
+        font-size: 22px;
+    }
+
+    .proposal-flower {
+        font-size: 35px;
+    }
+
+    .photo-frame img {
+        height: 210px;
+    }
+
+}
+
+
+/* REDUCE MOTION IF REQUESTED */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+
+}
