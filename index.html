@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Love Letter 💗</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- PAGE 1: WELCOME -->
+
+        <section id="welcome" class="screen">
+
+            <div class="flower-decoration">🌸</div>
+
+            <h1>Hey, Natasha💗</h1>
+
+            <p class="intro">
+                I made something special for you!
+            </p>
+
+            <div class="welcome-heart">♡</div>
+
+            <button id="openLetter">
+                Open your letter 💌
+            </button>
+
+        </section>
+
+
+        <!-- PAGE 2: ENVELOPE AND LETTER -->
+
+        <section id="letter" class="screen hidden">
+
+            <!-- ENVELOPE ANIMATION -->
+
+            <div id="envelopeAnimation" class="envelope-animation">
+
+                <div class="envelope">
+
+                    <div class="envelope-letter">💌</div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="envelope-heart">♡</div>
+
+                </div>
+
+                <p class="envelope-caption">
+                    A little message for you...
+                </p>
+
+            </div>
+
+
+            <!-- ACTUAL LETTER CONTENT -->
+
+            <div id="letterContent" class="letter-content-wrap">
+
+                <div class="letter-decoration">🌷</div>
+
+                <p class="small-heading">
+                    A MESSAGE FROM THE HEART
+                </p>
+
+                <div class="letter-card">
+
+                    <div class="letter-top">
+                        <span>♡</span>
+                        <span>✿</span>
+                        <span>♡</span>
+                        <span>☆</span>
+                    </div>
+
+                    <h2>Dear Natasha,</h2>
+
+                    <div class="letter-content">
+
+                        <p>
+                            I’ve been trying to find out how to put
+                            everything I’m feeling into words, and
+                            honestly, I don’t know where to start.
+
+                            I like you, like a lot, I genuinely love
+                            going on calls, I love our small chats,
+                            and the more I get to know you, the more
+                            I find myself wanting to experience more
+                            with you.
+
+                            I feel comfortable around you, and I
+                            appreciate the little moments we’ve shared
+                            so far. I don’t think you realise just how
+                            much I’ve enjoyed getting to know you.
+
+                            I appreciate all the times you’ve
+                            encouraged me and heard me out whenever
+                            I was feeling down or when life really
+                            showed me bums.
+
+                            I’d love the opportunity to be someone
+                            who gets to make you happy.
+                        </p>
+
+                    </div>
+
+                    <div class="letter-signature">
+
+                        With affection,
+
+                        <h3>Nkosi ♡</h3>
+
+                    </div>
+
+                </div>
+
+                <p class="letter-footer">
+                    There's something else I'd like to ask you...
+                </p>
+
+                <button id="showQuestion">
+                    One last thing... 💗
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 3: THE PROPOSAL -->
+
+        <section id="proposal" class="screen hidden">
+
+            <p class="small-heading">
+                ONE LAST THING...
+            </p>
+
+            <div class="proposal-flower">🌷</div>
+
+            <h1>I've been meaning to ask you...</h1>
+
+            <h2 class="main-question">
+                Can I be your boyfriend🥹? ♡
+            </h2>
+
+            <p class="proposal-subtitle">
+                I'd really love to see where this takes us.
+            </p>
+
+            <div class="button-container">
+
+                <button id="yesButton">
+                    Yes, I'd love to! 💗
+                </button>
+
+                <button id="noButton" class="secondary">
+                    No, thank you
+                </button>
+
+            </div>
+
+            <p id="responseMessage" class="response-message"
+               aria-live="polite"></p>
+
+        </section>
+
+
+        <!-- PAGE 4: CELEBRATION -->
+
+        <section id="response" class="screen hidden">
+
+            <div class="success-flower">💐</div>
+
+            <p class="small-heading">
+                A NEW LITTLE BEGINNING
+            </p>
+
+            <h1>♡SHE SAID YESSS!!!♡</h1>
+
+            <!-- OPTIONAL CELEBRATION VIDEO -->
+
+            <div class="celebration-area">
+
+                <video
+                    id="celebrationVideo"
+                    autoplay
+                    loop
+                    muted
+                    playsinline
+                    preload="auto"
+                >
+                    <source
+                        src="media/Dance.mp4"
+                        type="video/mp4"
+                    >
+            
+                    Your browser does not support video playback.
+                </video>
+            
+                <div
+                    id="celebrationFallback"
+                    class="celebration-fallback hidden"
+                >
+                    <span class="dancing-character">💃</span>
+                    <span class="dancing-heart">💗</span>
+                </div>
+
+            </div>
+
+            <div class="final-decoration">
+                ✿ ♡ ✿
+            </div>
+
+            <p class="footer-text">
+                Here's to something beautiful. 💗
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
